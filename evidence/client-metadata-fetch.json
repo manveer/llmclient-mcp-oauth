@@ -1,0 +1,10 @@
+{
+  "url": "https://raw.githubusercontent.com/manveer/llmclient-mcp-oauth/main/client-metadata.json",
+  "fetched_at": "2026-12-25T17:19:03.197220+00:00",
+  "sha256": "94ffc6ede6cc1b3de677790c99e5d5bcebf17f9bf6f4e011d4289379cdc4d9e6",
+  "content_type": "text/plain; charset=utf-8",
+  "cache_control": "max-age=300",
+  "matches_committed_json": true,
+  "exact_client_id_match": true,
+  "scope": "Separate public hosting check after the local OAuth run; not an AS outbound packet capture"
+}

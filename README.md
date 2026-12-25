@@ -57,7 +57,7 @@ The seven verifier tests use an ephemeral in-memory RSA fixture and real PyJWT v
 2. Authorization server: `http://127.0.0.1:8088/.well-known/oauth-authorization-server/realms/mcp-demo`.
 3. Client: `https://raw.githubusercontent.com/manveer/llmclient-mcp-oauth/main/client-metadata.json`.
 
-The third URL is the client ID. Keycloak fetches it when the client first authorizes. There is no RFC 7591 registration POST in the captured OAuth flow, even though Keycloak advertises a DCR endpoint.
+The third URL is the client ID. It is stable, but its contents can change when `main` changes; pinning source code does not freeze this live document. `evidence/client-metadata-snapshot.json` and `client-metadata-fetch.json` preserve a matching public copy and SHA-256 from a separate hosting check. Review metadata changes and operate caching/revalidation deliberately. Keycloak fetches it when the client first authorizes. There is no RFC 7591 registration POST in the captured OAuth flow, even though Keycloak advertises a DCR endpoint.
 
 `client.py` uses `ServerSettings(scopes=["mcp:read"])` to request only the demo permission. Without this override the pinned SDK adds advertised `offline_access`; because the document assigns only `mcp:read`, Keycloak rejects that request with `invalid_scope`. `realm.json` restores the standard `basic` subject mapper that a minimal explicit scope import otherwise omits.
 
