@@ -1,0 +1,5 @@
+{
+  "login": true,
+  "consent_shown": true,
+  "callback": "http://127.0.0.1:8766/cimd/callback?state=%5Bredacted%5D&session_state=%5Bredacted%5D&iss=http%3A%2F%2F127.0.0.1%3A8088%2Frealms%2Fmcp-demo&code=%5Bredacted%5D"
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "case": "unassigned_offline_scope",
+    "observed_client_error": "The authorization request failed: 'invalid_scope'",
+    "observed_keycloak_reason": "Invalid scopes: mcp:read offline_access",
+    "correction": "ServerSettings(scopes=[\"mcp:read\"])"
+  },
+  {
+    "case": "missing_basic_subject_mapper",
+    "observed_client_error": "A new access token was rejected or has already expired",
+    "correction": "Restore the basic client scope and its subject mapper in the imported realm."
+  }
+]

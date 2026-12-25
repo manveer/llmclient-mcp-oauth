@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "browser_request",
+    "method": "GET",
+    "url": "http://127.0.0.1:8766/f71be3809ec697d88a8a37a606563dda"
+  },
+  {
+    "kind": "browser_response",
+    "status": 302,
+    "url": "http://127.0.0.1:8766/f71be3809ec697d88a8a37a606563dda",
+    "location": "http://127.0.0.1:8088/realms/mcp-demo/protocol/openid-connect/auth?resource=http%3A%2F%2F127.0.0.1%3A8001%2Fmcp&response_type=code&client_id=https%3A%2F%2Fraw.githubusercontent.com%2Fmanveer%2Fllmclient-mcp-oauth%2Fmain%2Fclient-metadata.json&redirect_uri=http%3A%2F%2F127.0.0.1%3A8766%2Fcimd%2Fcallback&scope=mcp%3Aread&code_challenge=VWmp0S4OzHdfKx2Uz803twYUlkvxK7gsj__bkXLtt7w&code_challenge_method=S256&state=%5Bredacted%5D"
+  },
+  {
+    "kind": "browser_request",
+    "method": "GET",
+    "url": "http://127.0.0.1:8088/realms/mcp-demo/protocol/openid-connect/auth?resource=http%3A%2F%2F127.0.0.1%3A8001%2Fmcp&response_type=code&client_id=https%3A%2F%2Fraw.githubusercontent.com%2Fmanveer%2Fllmclient-mcp-oauth%2Fmain%2Fclient-metadata.json&redirect_uri=http%3A%2F%2F127.0.0.1%3A8766%2Fcimd%2Fcallback&scope=mcp%3Aread&code_challenge=VWmp0S4OzHdfKx2Uz803twYUlkvxK7gsj__bkXLtt7w&code_challenge_method=S256&state=%5Bredacted%5D"
+  },
+  {
+    "kind": "browser_response",
+    "status": 200,
+    "url": "http://127.0.0.1:8088/realms/mcp-demo/protocol/openid-connect/auth?resource=http%3A%2F%2F127.0.0.1%3A8001%2Fmcp&response_type=code&client_id=https%3A%2F%2Fraw.githubusercontent.com%2Fmanveer%2Fllmclient-mcp-oauth%2Fmain%2Fclient-metadata.json&redirect_uri=http%3A%2F%2F127.0.0.1%3A8766%2Fcimd%2Fcallback&scope=mcp%3Aread&code_challenge=VWmp0S4OzHdfKx2Uz803twYUlkvxK7gsj__bkXLtt7w&code_challenge_method=S256&state=%5Bredacted%5D",
+    "location": ""
+  },
+  {
+    "kind": "browser_request",
+    "method": "POST",
+    "url": "http://127.0.0.1:8088/realms/mcp-demo/login-actions/authenticate?session_code=%5Bredacted%5D&execution=%5Bredacted%5D&client_id=https%3A%2F%2Fraw.githubusercontent.com%2Fmanveer%2Fllmclient-mcp-oauth%2Fmain%2Fclient-metadata.json&tab_id=%5Bredacted%5D&client_data=%5Bredacted%5D"
+  },
+  {
+    "kind": "browser_response",
+    "status": 302,
+    "url": "http://127.0.0.1:8088/realms/mcp-demo/login-actions/authenticate?session_code=%5Bredacted%5D&execution=%5Bredacted%5D&client_id=https%3A%2F%2Fraw.githubusercontent.com%2Fmanveer%2Fllmclient-mcp-oauth%2Fmain%2Fclient-metadata.json&tab_id=%5Bredacted%5D&client_data=%5Bredacted%5D",
+    "location": "http://127.0.0.1:8088/realms/mcp-demo/login-actions/required-action?execution=%5Bredacted%5D&client_id=https%3A%2F%2Fraw.githubusercontent.com%2Fmanveer%2Fllmclient-mcp-oauth%2Fmain%2Fclient-metadata.json&tab_id=%5Bredacted%5D&client_data=%5Bredacted%5D"
+  },
+  {
+    "kind": "browser_request",
+    "method": "GET",
+    "url": "http://127.0.0.1:8088/realms/mcp-demo/login-actions/required-action?execution=%5Bredacted%5D&client_id=https%3A%2F%2Fraw.githubusercontent.com%2Fmanveer%2Fllmclient-mcp-oauth%2Fmain%2Fclient-metadata.json&tab_id=%5Bredacted%5D&client_data=%5Bredacted%5D"
+  },
+  {
+    "kind": "browser_response",
+    "status": 200,
+    "url": "http://127.0.0.1:8088/realms/mcp-demo/login-actions/required-action?execution=%5Bredacted%5D&client_id=https%3A%2F%2Fraw.githubusercontent.com%2Fmanveer%2Fllmclient-mcp-oauth%2Fmain%2Fclient-metadata.json&tab_id=%5Bredacted%5D&client_data=%5Bredacted%5D",
+    "location": ""
+  },
+  {
+    "kind": "browser_request",
+    "method": "POST",
+    "url": "http://127.0.0.1:8088/realms/mcp-demo/login-actions/consent?client_id=https%3A%2F%2Fraw.githubusercontent.com%2Fmanveer%2Fllmclient-mcp-oauth%2Fmain%2Fclient-metadata.json&tab_id=%5Bredacted%5D&client_data=%5Bredacted%5D"
+  },
+  {
+    "kind": "browser_response",
+    "status": 302,
+    "url": "http://127.0.0.1:8088/realms/mcp-demo/login-actions/consent?client_id=https%3A%2F%2Fraw.githubusercontent.com%2Fmanveer%2Fllmclient-mcp-oauth%2Fmain%2Fclient-metadata.json&tab_id=%5Bredacted%5D&client_data=%5Bredacted%5D",
+    "location": "http://127.0.0.1:8766/cimd/callback?state=%5Bredacted%5D&session_state=%5Bredacted%5D&iss=http%3A%2F%2F127.0.0.1%3A8088%2Frealms%2Fmcp-demo&code=%5Bredacted%5D"
+  },
+  {
+    "kind": "browser_request",
+    "method": "GET",
+    "url": "http://127.0.0.1:8766/cimd/callback?state=%5Bredacted%5D&session_state=%5Bredacted%5D&iss=http%3A%2F%2F127.0.0.1%3A8088%2Frealms%2Fmcp-demo&code=%5Bredacted%5D"
+  },
+  {
+    "kind": "browser_response",
+    "status": 200,
+    "url": "http://127.0.0.1:8766/cimd/callback?state=%5Bredacted%5D&session_state=%5Bredacted%5D&iss=http%3A%2F%2F127.0.0.1%3A8088%2Frealms%2Fmcp-demo&code=%5Bredacted%5D",
+    "location": ""
+  }
+]

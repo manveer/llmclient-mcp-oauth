@@ -1,0 +1,15 @@
+{
+  "protocol": "2026-07-28",
+  "result": {
+    "title": "Quarterly planning",
+    "body": "The synthetic planning review is scheduled for Friday."
+  },
+  "registration_kind": "metadata_document",
+  "client_id": "https://raw.githubusercontent.com/manveer/llmclient-mcp-oauth/main/client-metadata.json",
+  "issuer": "http://127.0.0.1:8088/realms/mcp-demo",
+  "resource": "http://127.0.0.1:8001/mcp",
+  "scopes": [
+    "mcp:read"
+  ],
+  "refresh_token_issued": true
+}

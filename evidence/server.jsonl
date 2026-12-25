@@ -1,0 +1,7 @@
+{"at":"2026-12-25T16:56:00.384599+00:00","http_method":"POST","path":"/mcp","mcp_method":"tools/call","bearer_present":false,"status":401}
+{"at":"2026-12-25T16:56:00.391464+00:00","http_method":"GET","path":"/.well-known/oauth-protected-resource/mcp","mcp_method":null,"bearer_present":false,"status":200}
+{"at":"2026-12-25T16:56:03.497394+00:00","http_method":"POST","path":"/mcp","mcp_method":"tools/call","bearer_present":true,"status":200}
+{"at":"2026-12-25T16:56:03.520705+00:00","http_method":"POST","path":"/mcp","mcp_method":"tools/list","bearer_present":true,"status":200}
+{"at":"2026-12-25T16:56:03.564304+00:00","http_method":"POST","path":"/mcp","mcp_method":"tools/call","bearer_present":false,"status":401}
+{"at":"2026-12-25T16:56:03.565330+00:00","http_method":"POST","path":"/mcp","mcp_method":"tools/call","bearer_present":true,"status":401}
+{"at":"2026-12-25T16:56:03.566398+00:00","http_method":"POST","path":"/mcp","mcp_method":"tools/call","bearer_present":true,"status":200}

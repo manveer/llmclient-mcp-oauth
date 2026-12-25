@@ -1,0 +1,167 @@
+{
+  "realm": "mcp-demo",
+  "enabled": true,
+  "displayName": "LLMClient MCP OAuth demo",
+  "sslRequired": "none",
+  "registrationAllowed": false,
+  "resetPasswordAllowed": false,
+  "accessTokenLifespan": 120,
+  "users": [
+    {
+      "username": "reader",
+      "enabled": true,
+      "email": "reader@example.invalid",
+      "emailVerified": true,
+      "firstName": "Demo",
+      "lastName": "Reader",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "demo-reader-only",
+          "temporary": false
+        }
+      ]
+    }
+  ],
+  "clientScopes": [
+    {
+      "name": "mcp:read",
+      "protocol": "openid-connect",
+      "attributes": {
+        "include.in.token.scope": "true",
+        "display.on.consent.screen": "true",
+        "consent.screen.text": "Read the synthetic demo note"
+      }
+    },
+    {
+      "name": "basic",
+      "description": "OpenID Connect basic token claims",
+      "protocol": "openid-connect",
+      "attributes": {
+        "include.in.token.scope": "false",
+        "display.on.consent.screen": "false"
+      },
+      "protocolMappers": [
+        {
+          "name": "sub",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-sub-mapper",
+          "consentRequired": false,
+          "config": {
+            "access.token.claim": "true",
+            "introspection.token.claim": "true"
+          }
+        },
+        {
+          "name": "auth_time",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-usersessionmodel-note-mapper",
+          "consentRequired": false,
+          "config": {
+            "user.session.note": "AUTH_TIME",
+            "claim.name": "auth_time",
+            "jsonType.label": "long",
+            "id.token.claim": "true",
+            "access.token.claim": "true",
+            "introspection.token.claim": "true"
+          }
+        }
+      ]
+    }
+  ],
+  "clientProfiles": {
+    "profiles": [
+      {
+        "name": "cimd-profile",
+        "description": "CIMD identity for the llmclient native demo",
+        "executors": [
+          {
+            "executor": "client-id-metadata-document",
+            "configuration": {
+              "cimd-allow-http-scheme": false,
+              "cimd-allow-permitted-domains": [
+                "raw.githubusercontent.com",
+                "127.0.0.1"
+              ],
+              "cimd-restrict-same-domain": false,
+              "cimd-required-properties": [
+                "client_name",
+                "redirect_uris"
+              ],
+              "only-allow-confidential-client": false,
+              "cimd-resource-indicator-allow-list": [
+                "http://127.0.0.1:8001/mcp"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "cimd-pkce-profile",
+        "executors": [
+          {
+            "executor": "pkce-enforcer",
+            "configuration": {
+              "auto-configure": true
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "clientPolicies": {
+    "policies": [
+      {
+        "name": "cimd-policy",
+        "enabled": true,
+        "conditions": [
+          {
+            "condition": "client-id-uri",
+            "configuration": {
+              "client-id-uri-scheme": [
+                "https"
+              ],
+              "client-id-uri-allow-permitted-domains": [
+                "raw.githubusercontent.com"
+              ]
+            }
+          }
+        ],
+        "profiles": [
+          "cimd-profile"
+        ]
+      },
+      {
+        "name": "cimd-pkce-policy",
+        "enabled": true,
+        "conditions": [
+          {
+            "condition": "client-updater-context",
+            "configuration": {
+              "update-client-source": [
+                "ByAnonymous"
+              ]
+            }
+          }
+        ],
+        "profiles": [
+          "cimd-pkce-profile"
+        ]
+      }
+    ]
+  },
+  "clients": [
+    {
+      "clientId": "llmclient-mcp-resource",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "bearerOnly": true,
+      "attributes": {
+        "resource_url": "http://127.0.0.1:8001/mcp"
+      }
+    }
+  ],
+  "defaultDefaultClientScopes": [
+    "basic"
+  ]
+}

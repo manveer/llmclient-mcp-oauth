@@ -1,0 +1,49 @@
+[
+  {
+    "case": "no_token",
+    "status": 401,
+    "www_authenticate": "Bearer resource_metadata=\"http://127.0.0.1:8001/.well-known/oauth-protected-resource/mcp\", scope=\"mcp:read\"",
+    "body": {
+      "error": "invalid_token",
+      "error_description": "Authentication required"
+    }
+  },
+  {
+    "case": "malformed_token",
+    "status": 401,
+    "www_authenticate": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"http://127.0.0.1:8001/.well-known/oauth-protected-resource/mcp\", scope=\"mcp:read\"",
+    "body": {
+      "error": "invalid_token",
+      "error_description": "Authentication required"
+    }
+  },
+  {
+    "case": "authorized",
+    "status": 200,
+    "www_authenticate": null,
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": {
+        "content": [
+          {
+            "text": "{\"title\":\"Quarterly planning\",\"body\":\"The synthetic planning review is scheduled for Friday.\"}",
+            "type": "text"
+          }
+        ],
+        "isError": false,
+        "resultType": "complete",
+        "structuredContent": {
+          "title": "Quarterly planning",
+          "body": "The synthetic planning review is scheduled for Friday."
+        },
+        "_meta": {
+          "io.modelcontextprotocol/serverInfo": {
+            "name": "llmclient-oauth-demo",
+            "version": "1.0.0"
+          }
+        }
+      }
+    }
+  }
+]
