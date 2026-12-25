@@ -1,7 +1,7 @@
 {
   "client_id": "https://raw.githubusercontent.com/manveer/llmclient-mcp-oauth/main/client-metadata.json",
   "client_name": "LLMClient MCP OAuth Demo",
-  "redirect_uris": ["http://127.0.0.1:8766/callback"],
+  "redirect_uris": ["http://127.0.0.1:8766/cimd/callback"],
   "application_type": "native",
   "grant_types": ["authorization_code", "refresh_token"],
   "response_types": ["code"],
