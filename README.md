@@ -35,7 +35,7 @@ python client.py
 
 The SDK opens a browser. Sign in to the **local fixture realm only** with username `reader` and password `demo-reader-only`, review the read permission, then approve. Keycloak can reuse that consent on subsequent logins. The client prints the synthetic note, registration kind `metadata_document`, issuer, audience resource and granted `mcp:read` scope. A normal session-bound refresh token is issued; the demo does not request `offline_access`.
 
-The client also records direct HTTP probes: no token -> 401; malformed token -> 401; valid token -> 200. Sanitized results go to `evidence/`. Access tokens, refresh tokens, authorization codes, state, PKCE verifiers and browser credentials are not saved. Tokens remain in the client process's memory.
+The client also records direct HTTP probes: no token -> 401; malformed token -> 401; valid token -> 200. It refreshes once, confirms a new refresh token, then checks that the consumed token is rejected with `invalid_grant`. The isolated realm enables refresh-token revocation with zero reuse. Sanitized results go to `evidence/`. Access tokens, refresh tokens, authorization codes, state, PKCE verifiers and browser credentials are not saved. Tokens remain in the client process's memory.
 
 ## Automated local check
 
@@ -73,7 +73,7 @@ The server uses a fixed trusted issuer/JWKS endpoint and checks signature, `iss`
 
 ## Evidence and cleanup
 
-`evidence/result.json`, `http-checks.json`, `oauth.jsonl`, `browser.json` and `server.jsonl` capture the successful flow and selected checks. `verifier-tests.txt` records the local test results. The OAuth metadata payload is public; token-bearing fields are redacted. The initial scope and missing-subject failures are summarized in `evidence/setup-errors.json`.
+`evidence/result.json`, `http-checks.json`, `oauth.jsonl`, `browser.json` and `server.jsonl` capture the successful flow and selected checks. `refresh-rotation.json` records issuance of a replacement refresh token and rejection of the consumed token. `verifier-tests.txt` records the local test results. The OAuth metadata payload is public; token-bearing fields are redacted. The initial scope and missing-subject failures are summarized in `evidence/setup-errors.json`.
 
 Stop the Python server with Ctrl-C and stop the disposable realm:
 

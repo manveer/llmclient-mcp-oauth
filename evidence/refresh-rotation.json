@@ -1,0 +1,8 @@
+{
+  "new_refresh_token_issued": true,
+  "consumed_refresh_token_status": 400,
+  "consumed_refresh_token_error": {
+    "error": "invalid_grant",
+    "error_description": "Maximum allowed refresh token reuse exceeded"
+  }
+}

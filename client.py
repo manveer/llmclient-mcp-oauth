@@ -59,6 +59,17 @@ async def main(automated=False):
             checks.append({"case": case, "status": response.status_code, "www_authenticate": response.headers.get("www-authenticate"), "body": response.json()})
             assert response.status_code == expected, checks[-1]
     Path("evidence/http-checks.json").write_text(json.dumps(checks, indent=2)+"\n")
+    refreshed = await auth.for_server(RESOURCE).refresh()
+    assert refreshed.refresh_token and refreshed.refresh_token != tokens.refresh_token
+    async with oauth_http() as http:
+        reused = await http.post(tokens.authorization_server.token_endpoint, data={
+            "grant_type": "refresh_token", "refresh_token": tokens.refresh_token,
+            "client_id": tokens.client.client_id, "resource": RESOURCE,
+        })
+        assert reused.status_code == 400 and reused.json().get("error") == "invalid_grant"
+    rotation = {"new_refresh_token_issued": True, "consumed_refresh_token_status": reused.status_code,
+                "consumed_refresh_token_error": reused.json()}
+    Path("evidence/refresh-rotation.json").write_text(json.dumps(rotation, indent=2)+"\n")
     summary = {
         "protocol": protocol, "result": result.structured_content,
         "registration_kind": tokens.client.kind if tokens.client else None,

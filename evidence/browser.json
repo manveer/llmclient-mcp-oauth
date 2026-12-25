@@ -2,23 +2,23 @@
   {
     "kind": "browser_request",
     "method": "GET",
-    "url": "http://127.0.0.1:8766/f71be3809ec697d88a8a37a606563dda"
+    "url": "http://127.0.0.1:8766/d3e33e904533125259eb087e4b906fc8"
   },
   {
     "kind": "browser_response",
     "status": 302,
-    "url": "http://127.0.0.1:8766/f71be3809ec697d88a8a37a606563dda",
-    "location": "http://127.0.0.1:8088/realms/mcp-demo/protocol/openid-connect/auth?resource=http%3A%2F%2F127.0.0.1%3A8001%2Fmcp&response_type=code&client_id=https%3A%2F%2Fraw.githubusercontent.com%2Fmanveer%2Fllmclient-mcp-oauth%2Fmain%2Fclient-metadata.json&redirect_uri=http%3A%2F%2F127.0.0.1%3A8766%2Fcimd%2Fcallback&scope=mcp%3Aread&code_challenge=VWmp0S4OzHdfKx2Uz803twYUlkvxK7gsj__bkXLtt7w&code_challenge_method=S256&state=%5Bredacted%5D"
+    "url": "http://127.0.0.1:8766/d3e33e904533125259eb087e4b906fc8",
+    "location": "http://127.0.0.1:8088/realms/mcp-demo/protocol/openid-connect/auth?resource=http%3A%2F%2F127.0.0.1%3A8001%2Fmcp&response_type=code&client_id=https%3A%2F%2Fraw.githubusercontent.com%2Fmanveer%2Fllmclient-mcp-oauth%2Fmain%2Fclient-metadata.json&redirect_uri=http%3A%2F%2F127.0.0.1%3A8766%2Fcimd%2Fcallback&scope=mcp%3Aread&code_challenge=b4cYCy6Y88ZYtsIn_G8V1bdf8EVZPjn5GjZjz2avyIQ&code_challenge_method=S256&state=%5Bredacted%5D"
   },
   {
     "kind": "browser_request",
     "method": "GET",
-    "url": "http://127.0.0.1:8088/realms/mcp-demo/protocol/openid-connect/auth?resource=http%3A%2F%2F127.0.0.1%3A8001%2Fmcp&response_type=code&client_id=https%3A%2F%2Fraw.githubusercontent.com%2Fmanveer%2Fllmclient-mcp-oauth%2Fmain%2Fclient-metadata.json&redirect_uri=http%3A%2F%2F127.0.0.1%3A8766%2Fcimd%2Fcallback&scope=mcp%3Aread&code_challenge=VWmp0S4OzHdfKx2Uz803twYUlkvxK7gsj__bkXLtt7w&code_challenge_method=S256&state=%5Bredacted%5D"
+    "url": "http://127.0.0.1:8088/realms/mcp-demo/protocol/openid-connect/auth?resource=http%3A%2F%2F127.0.0.1%3A8001%2Fmcp&response_type=code&client_id=https%3A%2F%2Fraw.githubusercontent.com%2Fmanveer%2Fllmclient-mcp-oauth%2Fmain%2Fclient-metadata.json&redirect_uri=http%3A%2F%2F127.0.0.1%3A8766%2Fcimd%2Fcallback&scope=mcp%3Aread&code_challenge=b4cYCy6Y88ZYtsIn_G8V1bdf8EVZPjn5GjZjz2avyIQ&code_challenge_method=S256&state=%5Bredacted%5D"
   },
   {
     "kind": "browser_response",
     "status": 200,
-    "url": "http://127.0.0.1:8088/realms/mcp-demo/protocol/openid-connect/auth?resource=http%3A%2F%2F127.0.0.1%3A8001%2Fmcp&response_type=code&client_id=https%3A%2F%2Fraw.githubusercontent.com%2Fmanveer%2Fllmclient-mcp-oauth%2Fmain%2Fclient-metadata.json&redirect_uri=http%3A%2F%2F127.0.0.1%3A8766%2Fcimd%2Fcallback&scope=mcp%3Aread&code_challenge=VWmp0S4OzHdfKx2Uz803twYUlkvxK7gsj__bkXLtt7w&code_challenge_method=S256&state=%5Bredacted%5D",
+    "url": "http://127.0.0.1:8088/realms/mcp-demo/protocol/openid-connect/auth?resource=http%3A%2F%2F127.0.0.1%3A8001%2Fmcp&response_type=code&client_id=https%3A%2F%2Fraw.githubusercontent.com%2Fmanveer%2Fllmclient-mcp-oauth%2Fmain%2Fclient-metadata.json&redirect_uri=http%3A%2F%2F127.0.0.1%3A8766%2Fcimd%2Fcallback&scope=mcp%3Aread&code_challenge=b4cYCy6Y88ZYtsIn_G8V1bdf8EVZPjn5GjZjz2avyIQ&code_challenge_method=S256&state=%5Bredacted%5D",
     "location": ""
   },
   {

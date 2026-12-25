@@ -163,5 +163,7 @@
   ],
   "defaultDefaultClientScopes": [
     "basic"
-  ]
+  ],
+  "revokeRefreshToken": true,
+  "refreshTokenMaxReuse": 0
 }
